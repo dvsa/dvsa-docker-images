@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.0](https://github.com/dvsa/dvsa-docker-images/compare/v0.9.0...v0.10.0) (2026-12-23)
+
+
+### Features
+
+* give the php 8.2 to 8.4 fpm-nginx images the php 8.6 session defaults ([#93](https://github.com/dvsa/dvsa-docker-images/issues/93)) ([a5d7d0d](https://github.com/dvsa/dvsa-docker-images/commit/a5d7d0d0e9434a234c1c2aabf6c4aea4db4e77e0))
+
 ## [0.9.0](https://github.com/dvsa/dvsa-docker-images/compare/v0.8.0...v0.9.0) (2026-12-17)
 
 
